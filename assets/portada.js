@@ -162,7 +162,7 @@
   }
 
   /* 6. Cajas con tu marca: tocar un tipo lo elige (uno a la vez; tocarlo otra vez lo quita) y lo pone en el mensaje */
-  var BASE_MARCA = 'Hola PAKZA, quiero cotizar cajas con mi marca [WEB]';
+  var BASE_MARCA = 'Hola PAKZA, quiero comprar cajas con mi marca [WEB]';
   var med = $('[data-medida]'), tipos = med ? $$('[data-tipo]', med) : [], flota = $('.wa-flota');
   function msjMarca() {
     var t = tipos.filter(function (b) { return b.getAttribute('aria-pressed') === 'true'; })[0], l = [BASE_MARCA];

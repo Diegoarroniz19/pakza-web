@@ -117,14 +117,14 @@
         var f = a.closest('.lin-fila'), g = a.closest('.lin-grupo');
         if (!f) return;
         var cod = $('.lin-cod', f).textContent, med = $('.lin-med', f).textContent.replace(/ × /g, ' x '), tipo = g ? $('.lin-tit b', g).textContent : '';
-        a.href = wa('Hola PAKZA, quiero cotizar la caja ' + cod + ' (' + med + '), ' + tipo.toLowerCase() + '.\nPiezas: \nCon mi logo (sí o no): \n[WEB]');
+        a.href = wa('Hola PAKZA, quiero comprar la caja ' + cod + ' (' + med + '), ' + tipo.toLowerCase() + '.\nPiezas: \nCon mi logo (sí o no): \n[WEB]');
       });
     });
     // WhatsApp de "medida personalizada" por grupo
     $$('[data-cotizar-medida]').forEach(function (a) {
       a.addEventListener('click', function () {
         var g = a.closest('.lin-grupo'), ahorra = !!$('.lin-suaje', g), tipo = $('.lin-tit b', g).textContent;
-        a.href = wa('Hola PAKZA, quiero cotizar una caja a mi medida' + (ahorra ? ' (con suaje)' : ' (sin suaje)') + '.\nTipo: ' + tipo +
+        a.href = wa('Hola PAKZA, quiero comprar una caja a mi medida' + (ahorra ? ' (con suaje)' : ' (sin suaje)') + '.\nTipo: ' + tipo +
           '\nPiezas: \nMedidas (largo x ancho x alto, en cm): \n[WEB]');
       });
     });
