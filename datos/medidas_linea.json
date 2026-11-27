@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-22",
+ "actualizado": "2026-11-27",
  "whatsapp": "523313673566",
  "grupos": [
   {
@@ -32,8 +32,8 @@
   {
    "clave": "tm",
    "prefijo": "TM",
-   "nombre": "Troqueladas, microcorrugado (mailers)",
-   "texto": "Mailers, cajas con funda deslizable y cajas para huevo. Con una medida de línea te ahorras el suaje.",
+   "nombre": "Troqueladas, microcorrugado",
+   "texto": "Mailers, charolas, cajas con tapa abatible, cajas con funda deslizable y cajas para huevo (cada código dice su modelo). Con una medida de línea te ahorras el suaje.",
    "minimo": 300,
    "ahorra_suaje": true,
    "total": 18
@@ -61,7 +61,10 @@
    ],
    "medida": "23.5 × 16 × 34.5 cm",
    "ahorra_suaje": false,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "separadores",
+   "modelo_nombre": "Caja regular con separadores para 6 botellas",
+   "modelo_corto": "con separadores"
   },
   {
    "codigo": "CS-002",
@@ -75,7 +78,10 @@
    ],
    "medida": "55 × 16.5 × 24 cm",
    "ahorra_suaje": false,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "separadores",
+   "modelo_nombre": "Caja regular con separadores para 6 botellas",
+   "modelo_corto": "con separadores"
   },
   {
    "codigo": "CS-003",
@@ -89,7 +95,10 @@
    ],
    "medida": "37.6 × 19.1 × 22.8 cm",
    "ahorra_suaje": false,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "separadores",
+   "modelo_nombre": "Caja regular con separadores para 6 botellas",
+   "modelo_corto": "con separadores"
   },
   {
    "codigo": "CS-004",
@@ -103,7 +112,10 @@
    ],
    "medida": "23 × 15.5 × 33.5 cm",
    "ahorra_suaje": false,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "separadores",
+   "modelo_nombre": "Caja regular con separadores para 6 botellas",
+   "modelo_corto": "con separadores"
   },
   {
    "codigo": "CS-005",
@@ -117,7 +129,10 @@
    ],
    "medida": "52.6 × 13.5 × 21.3 cm",
    "ahorra_suaje": false,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "separadores",
+   "modelo_nombre": "Caja regular con separadores para 6 botellas",
+   "modelo_corto": "con separadores"
   },
   {
    "codigo": "CS-006",
@@ -131,7 +146,10 @@
    ],
    "medida": "28.5 × 19.1 × 25.5 cm",
    "ahorra_suaje": false,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "separadores",
+   "modelo_nombre": "Caja regular con separadores para 6 botellas",
+   "modelo_corto": "con separadores"
   },
   {
    "codigo": "CS-007",
@@ -145,7 +163,10 @@
    ],
    "medida": "26.8 × 17.7 × 25 cm",
    "ahorra_suaje": false,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "separadores",
+   "modelo_nombre": "Caja regular con separadores para 6 botellas",
+   "modelo_corto": "con separadores"
   },
   {
    "codigo": "CS-008",
@@ -159,7 +180,10 @@
    ],
    "medida": "22.6 × 15 × 36 cm",
    "ahorra_suaje": false,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "separadores",
+   "modelo_nombre": "Caja regular con separadores para 6 botellas",
+   "modelo_corto": "con separadores"
   },
   {
    "codigo": "CS-009",
@@ -173,7 +197,10 @@
    ],
    "medida": "46 × 25 × 25 cm",
    "ahorra_suaje": false,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "regular",
+   "modelo_nombre": "Caja regular de 4 solapas",
+   "modelo_corto": "caja regular"
   },
   {
    "codigo": "CS-010",
@@ -187,7 +214,10 @@
    ],
    "medida": "40 × 20.5 × 19 cm",
    "ahorra_suaje": false,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "regular",
+   "modelo_nombre": "Caja regular de 4 solapas",
+   "modelo_corto": "caja regular"
   },
   {
    "codigo": "CS-011",
@@ -201,7 +231,10 @@
    ],
    "medida": "40 × 20 × 25 cm",
    "ahorra_suaje": false,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "regular",
+   "modelo_nombre": "Caja regular de 4 solapas",
+   "modelo_corto": "caja regular"
   },
   {
    "codigo": "CS-012",
@@ -215,7 +248,10 @@
    ],
    "medida": "51 × 25.7 × 17.5 cm",
    "ahorra_suaje": false,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "regular",
+   "modelo_nombre": "Caja regular de 4 solapas",
+   "modelo_corto": "caja regular"
   },
   {
    "codigo": "CS-013",
@@ -229,7 +265,10 @@
    ],
    "medida": "40.8 × 34 × 13.8 cm",
    "ahorra_suaje": false,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "regular",
+   "modelo_nombre": "Caja regular de 4 solapas",
+   "modelo_corto": "caja regular"
   },
   {
    "codigo": "CS-014",
@@ -243,7 +282,10 @@
    ],
    "medida": "33.6 × 27.5 × 10.3 cm",
    "ahorra_suaje": false,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "regular",
+   "modelo_nombre": "Caja regular de 4 solapas",
+   "modelo_corto": "caja regular"
   },
   {
    "codigo": "CS-015",
@@ -257,7 +299,10 @@
    ],
    "medida": "30 × 20 × 20 cm",
    "ahorra_suaje": false,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "regular",
+   "modelo_nombre": "Caja regular de 4 solapas",
+   "modelo_corto": "caja regular"
   },
   {
    "codigo": "CS-016",
@@ -271,7 +316,10 @@
    ],
    "medida": "35 × 35 × 37 cm",
    "ahorra_suaje": false,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "regular",
+   "modelo_nombre": "Caja regular de 4 solapas",
+   "modelo_corto": "caja regular"
   },
   {
    "codigo": "CS-017",
@@ -285,7 +333,10 @@
    ],
    "medida": "20 × 20 × 15 cm",
    "ahorra_suaje": false,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "regular",
+   "modelo_nombre": "Caja regular de 4 solapas",
+   "modelo_corto": "caja regular"
   },
   {
    "codigo": "CS-018",
@@ -299,7 +350,10 @@
    ],
    "medida": "22 × 18 × 15 cm",
    "ahorra_suaje": false,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "regular",
+   "modelo_nombre": "Caja regular de 4 solapas",
+   "modelo_corto": "caja regular"
   },
   {
    "codigo": "CS-019",
@@ -313,7 +367,10 @@
    ],
    "medida": "29 × 22 × 10 cm",
    "ahorra_suaje": false,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "regular",
+   "modelo_nombre": "Caja regular de 4 solapas",
+   "modelo_corto": "caja regular"
   },
   {
    "codigo": "CS-020",
@@ -327,7 +384,10 @@
    ],
    "medida": "35 × 35 × 15 cm",
    "ahorra_suaje": false,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "regular",
+   "modelo_nombre": "Caja regular de 4 solapas",
+   "modelo_corto": "caja regular"
   },
   {
    "codigo": "CS-021",
@@ -341,7 +401,10 @@
    ],
    "medida": "59 × 42 × 17 cm",
    "ahorra_suaje": false,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "regular",
+   "modelo_nombre": "Caja regular de 4 solapas",
+   "modelo_corto": "caja regular"
   },
   {
    "codigo": "CS-022",
@@ -355,7 +418,10 @@
    ],
    "medida": "31.4 × 15.7 × 20 cm",
    "ahorra_suaje": false,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "regular",
+   "modelo_nombre": "Caja regular de 4 solapas",
+   "modelo_corto": "caja regular"
   },
   {
    "codigo": "CS-023",
@@ -369,7 +435,10 @@
    ],
    "medida": "34.7 × 26 × 30.7 cm",
    "ahorra_suaje": false,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "regular",
+   "modelo_nombre": "Caja regular de 4 solapas",
+   "modelo_corto": "caja regular"
   },
   {
    "codigo": "CS-024",
@@ -383,7 +452,10 @@
    ],
    "medida": "30 × 20 × 10 cm",
    "ahorra_suaje": false,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "regular",
+   "modelo_nombre": "Caja regular de 4 solapas",
+   "modelo_corto": "caja regular"
   },
   {
    "codigo": "CS-025",
@@ -397,7 +469,10 @@
    ],
    "medida": "25 × 25 × 25 cm",
    "ahorra_suaje": false,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "regular",
+   "modelo_nombre": "Caja regular de 4 solapas",
+   "modelo_corto": "caja regular"
   },
   {
    "codigo": "CS-026",
@@ -411,7 +486,10 @@
    ],
    "medida": "23 × 15 × 10 cm",
    "ahorra_suaje": false,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "regular",
+   "modelo_nombre": "Caja regular de 4 solapas",
+   "modelo_corto": "caja regular"
   },
   {
    "codigo": "CS-027",
@@ -425,7 +503,10 @@
    ],
    "medida": "20 × 11 × 10 cm",
    "ahorra_suaje": false,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "regular",
+   "modelo_nombre": "Caja regular de 4 solapas",
+   "modelo_corto": "caja regular"
   },
   {
    "codigo": "CS-028",
@@ -439,7 +520,10 @@
    ],
    "medida": "30.8 × 27.8 × 13.5 cm",
    "ahorra_suaje": false,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "regular",
+   "modelo_nombre": "Caja regular de 4 solapas",
+   "modelo_corto": "caja regular"
   },
   {
    "codigo": "CS-029",
@@ -453,7 +537,10 @@
    ],
    "medida": "22 × 18 × 18 cm",
    "ahorra_suaje": false,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "regular",
+   "modelo_nombre": "Caja regular de 4 solapas",
+   "modelo_corto": "caja regular"
   },
   {
    "codigo": "CS-030",
@@ -467,7 +554,10 @@
    ],
    "medida": "30 × 20 × 13.5 cm",
    "ahorra_suaje": false,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "regular",
+   "modelo_nombre": "Caja regular de 4 solapas",
+   "modelo_corto": "caja regular"
   },
   {
    "codigo": "CS-031",
@@ -481,7 +571,10 @@
    ],
    "medida": "37.5 × 28 × 12.5 cm",
    "ahorra_suaje": false,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "regular",
+   "modelo_nombre": "Caja regular de 4 solapas",
+   "modelo_corto": "caja regular"
   },
   {
    "codigo": "CS-032",
@@ -495,7 +588,10 @@
    ],
    "medida": "33.5 × 19.5 × 10.5 cm",
    "ahorra_suaje": false,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "regular",
+   "modelo_nombre": "Caja regular de 4 solapas",
+   "modelo_corto": "caja regular"
   },
   {
    "codigo": "CS-033",
@@ -509,7 +605,10 @@
    ],
    "medida": "25.7 × 14.6 × 8.7 cm",
    "ahorra_suaje": false,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "regular",
+   "modelo_nombre": "Caja regular de 4 solapas",
+   "modelo_corto": "caja regular"
   },
   {
    "codigo": "CS-034",
@@ -523,7 +622,10 @@
    ],
    "medida": "20.5 × 20.5 × 15.5 cm",
    "ahorra_suaje": false,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "regular",
+   "modelo_nombre": "Caja regular de 4 solapas",
+   "modelo_corto": "caja regular"
   },
   {
    "codigo": "CS-035",
@@ -537,7 +639,10 @@
    ],
    "medida": "30.4 × 23.4 × 25.8 cm",
    "ahorra_suaje": false,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "regular",
+   "modelo_nombre": "Caja regular de 4 solapas",
+   "modelo_corto": "caja regular"
   },
   {
    "codigo": "CS-036",
@@ -551,7 +656,10 @@
    ],
    "medida": "71 × 30 × 30 cm",
    "ahorra_suaje": false,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "regular",
+   "modelo_nombre": "Caja regular de 4 solapas",
+   "modelo_corto": "caja regular"
   },
   {
    "codigo": "CS-037",
@@ -565,7 +673,10 @@
    ],
    "medida": "19 × 12.5 × 11 cm",
    "ahorra_suaje": false,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "regular",
+   "modelo_nombre": "Caja regular de 4 solapas",
+   "modelo_corto": "caja regular"
   },
   {
    "codigo": "CS-038",
@@ -579,7 +690,10 @@
    ],
    "medida": "20 × 15 × 20 cm",
    "ahorra_suaje": false,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "regular",
+   "modelo_nombre": "Caja regular de 4 solapas",
+   "modelo_corto": "caja regular"
   },
   {
    "codigo": "CS-039",
@@ -593,7 +707,10 @@
    ],
    "medida": "30 × 30 × 20 cm",
    "ahorra_suaje": false,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "regular",
+   "modelo_nombre": "Caja regular de 4 solapas",
+   "modelo_corto": "caja regular"
   },
   {
    "codigo": "CS-040",
@@ -607,7 +724,10 @@
    ],
    "medida": "45 × 30 × 20 cm",
    "ahorra_suaje": false,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "regular",
+   "modelo_nombre": "Caja regular de 4 solapas",
+   "modelo_corto": "caja regular"
   },
   {
    "codigo": "CS-041",
@@ -621,7 +741,10 @@
    ],
    "medida": "27 × 22 × 19 cm",
    "ahorra_suaje": false,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "regular",
+   "modelo_nombre": "Caja regular de 4 solapas",
+   "modelo_corto": "caja regular"
   },
   {
    "codigo": "CS-042",
@@ -635,7 +758,10 @@
    ],
    "medida": "44 × 17.3 × 43.5 cm",
    "ahorra_suaje": false,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "regular",
+   "modelo_nombre": "Caja regular de 4 solapas",
+   "modelo_corto": "caja regular"
   },
   {
    "codigo": "CD-001",
@@ -649,7 +775,10 @@
    ],
    "medida": "32.5 × 22.5 × 33 cm",
    "ahorra_suaje": false,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "regular",
+   "modelo_nombre": "Caja regular de 4 solapas",
+   "modelo_corto": "caja regular"
   },
   {
    "codigo": "CD-002",
@@ -663,7 +792,10 @@
    ],
    "medida": "23 × 15.5 × 33.5 cm",
    "ahorra_suaje": false,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "regular",
+   "modelo_nombre": "Caja regular de 4 solapas",
+   "modelo_corto": "caja regular"
   },
   {
    "codigo": "CD-003",
@@ -677,7 +809,10 @@
    ],
    "medida": "26 × 17.4 × 31.5 cm",
    "ahorra_suaje": false,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "regular",
+   "modelo_nombre": "Caja regular de 4 solapas",
+   "modelo_corto": "caja regular"
   },
   {
    "codigo": "CD-004",
@@ -691,7 +826,10 @@
    ],
    "medida": "26 × 17.4 × 29 cm",
    "ahorra_suaje": false,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "regular",
+   "modelo_nombre": "Caja regular de 4 solapas",
+   "modelo_corto": "caja regular"
   },
   {
    "codigo": "CD-005",
@@ -705,7 +843,10 @@
    ],
    "medida": "28 × 18.5 × 24.2 cm",
    "ahorra_suaje": false,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "regular",
+   "modelo_nombre": "Caja regular de 4 solapas",
+   "modelo_corto": "caja regular"
   },
   {
    "codigo": "CD-006",
@@ -719,7 +860,10 @@
    ],
    "medida": "26 × 17.4 × 29 cm",
    "ahorra_suaje": false,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "regular",
+   "modelo_nombre": "Caja regular de 4 solapas",
+   "modelo_corto": "caja regular"
   },
   {
    "codigo": "CD-007",
@@ -733,7 +877,10 @@
    ],
    "medida": "23.5 × 16 × 34.5 cm",
    "ahorra_suaje": false,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "regular",
+   "modelo_nombre": "Caja regular de 4 solapas",
+   "modelo_corto": "caja regular"
   },
   {
    "codigo": "CD-008",
@@ -747,7 +894,10 @@
    ],
    "medida": "40 × 13.5 × 24.5 cm",
    "ahorra_suaje": false,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "regular",
+   "modelo_nombre": "Caja regular de 4 solapas",
+   "modelo_corto": "caja regular"
   },
   {
    "codigo": "CD-009",
@@ -761,7 +911,10 @@
    ],
    "medida": "55 × 16.5 × 24 cm",
    "ahorra_suaje": false,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "regular",
+   "modelo_nombre": "Caja regular de 4 solapas",
+   "modelo_corto": "caja regular"
   },
   {
    "codigo": "CD-010",
@@ -775,7 +928,10 @@
    ],
    "medida": "29 × 15.5 × 30.8 cm",
    "ahorra_suaje": false,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "regular",
+   "modelo_nombre": "Caja regular de 4 solapas",
+   "modelo_corto": "caja regular"
   },
   {
    "codigo": "CD-011",
@@ -789,7 +945,10 @@
    ],
    "medida": "28.5 × 19.1 × 25.5 cm",
    "ahorra_suaje": false,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "regular",
+   "modelo_nombre": "Caja regular de 4 solapas",
+   "modelo_corto": "caja regular"
   },
   {
    "codigo": "CD-012",
@@ -803,7 +962,10 @@
    ],
    "medida": "22.6 × 15 × 36 cm",
    "ahorra_suaje": false,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "regular",
+   "modelo_nombre": "Caja regular de 4 solapas",
+   "modelo_corto": "caja regular"
   },
   {
    "codigo": "CD-013",
@@ -817,7 +979,10 @@
    ],
    "medida": "66 × 33 × 33 cm",
    "ahorra_suaje": false,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "regular",
+   "modelo_nombre": "Caja regular de 4 solapas",
+   "modelo_corto": "caja regular"
   },
   {
    "codigo": "CD-014",
@@ -831,7 +996,10 @@
    ],
    "medida": "68 × 24 × 29 cm",
    "ahorra_suaje": false,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "regular",
+   "modelo_nombre": "Caja regular de 4 solapas",
+   "modelo_corto": "caja regular"
   },
   {
    "codigo": "CD-015",
@@ -845,7 +1013,10 @@
    ],
    "medida": "60 × 50 × 48 cm",
    "ahorra_suaje": false,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "regular",
+   "modelo_nombre": "Caja regular de 4 solapas",
+   "modelo_corto": "caja regular"
   },
   {
    "codigo": "CD-016",
@@ -859,7 +1030,10 @@
    ],
    "medida": "100 × 40 × 35 cm",
    "ahorra_suaje": false,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "regular",
+   "modelo_nombre": "Caja regular de 4 solapas",
+   "modelo_corto": "caja regular"
   },
   {
    "codigo": "CD-017",
@@ -873,7 +1047,10 @@
    ],
    "medida": "47 × 47 × 36 cm",
    "ahorra_suaje": false,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "regular",
+   "modelo_nombre": "Caja regular de 4 solapas",
+   "modelo_corto": "caja regular"
   },
   {
    "codigo": "CD-018",
@@ -887,7 +1064,10 @@
    ],
    "medida": "47 × 46.7 × 42 cm",
    "ahorra_suaje": false,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "regular",
+   "modelo_nombre": "Caja regular de 4 solapas",
+   "modelo_corto": "caja regular"
   },
   {
    "codigo": "CD-019",
@@ -901,7 +1081,10 @@
    ],
    "medida": "58 × 58 × 51 cm",
    "ahorra_suaje": false,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "regular",
+   "modelo_nombre": "Caja regular de 4 solapas",
+   "modelo_corto": "caja regular"
   },
   {
    "codigo": "CD-020",
@@ -915,7 +1098,10 @@
    ],
    "medida": "53 × 47.5 × 42.2 cm",
    "ahorra_suaje": false,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "regular",
+   "modelo_nombre": "Caja regular de 4 solapas",
+   "modelo_corto": "caja regular"
   },
   {
    "codigo": "CD-021",
@@ -929,7 +1115,10 @@
    ],
    "medida": "52 × 42 × 33.7 cm",
    "ahorra_suaje": false,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "regular",
+   "modelo_nombre": "Caja regular de 4 solapas",
+   "modelo_corto": "caja regular"
   },
   {
    "codigo": "CD-022",
@@ -943,7 +1132,10 @@
    ],
    "medida": "37.5 × 32 × 13 cm",
    "ahorra_suaje": false,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "regular",
+   "modelo_nombre": "Caja regular de 4 solapas",
+   "modelo_corto": "caja regular"
   },
   {
    "codigo": "CD-023",
@@ -957,7 +1149,10 @@
    ],
    "medida": "75.2 × 40 × 45.5 cm",
    "ahorra_suaje": false,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "regular",
+   "modelo_nombre": "Caja regular de 4 solapas",
+   "modelo_corto": "caja regular"
   },
   {
    "codigo": "CD-024",
@@ -971,7 +1166,10 @@
    ],
    "medida": "55 × 54 × 40 cm",
    "ahorra_suaje": false,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "regular",
+   "modelo_nombre": "Caja regular de 4 solapas",
+   "modelo_corto": "caja regular"
   },
   {
    "codigo": "CD-026",
@@ -985,7 +1183,10 @@
    ],
    "medida": "30.5 × 27 × 17.8 cm",
    "ahorra_suaje": false,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "regular",
+   "modelo_nombre": "Caja regular de 4 solapas",
+   "modelo_corto": "caja regular"
   },
   {
    "codigo": "CD-027",
@@ -999,7 +1200,10 @@
    ],
    "medida": "29 × 25.5 × 16 cm",
    "ahorra_suaje": false,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "regular",
+   "modelo_nombre": "Caja regular de 4 solapas",
+   "modelo_corto": "caja regular"
   },
   {
    "codigo": "CD-028",
@@ -1013,7 +1217,10 @@
    ],
    "medida": "30 × 27 × 14 cm",
    "ahorra_suaje": false,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "regular",
+   "modelo_nombre": "Caja regular de 4 solapas",
+   "modelo_corto": "caja regular"
   },
   {
    "codigo": "CD-029",
@@ -1027,7 +1234,10 @@
    ],
    "medida": "40 × 33 × 31 cm",
    "ahorra_suaje": false,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "regular",
+   "modelo_nombre": "Caja regular de 4 solapas",
+   "modelo_corto": "caja regular"
   },
   {
    "codigo": "CD-031",
@@ -1041,7 +1251,10 @@
    ],
    "medida": "40 × 40 × 17 cm",
    "ahorra_suaje": false,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "regular",
+   "modelo_nombre": "Caja regular de 4 solapas",
+   "modelo_corto": "caja regular"
   },
   {
    "codigo": "CD-032",
@@ -1055,7 +1268,10 @@
    ],
    "medida": "44.2 × 28.5 × 32.1 cm",
    "ahorra_suaje": false,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "regular",
+   "modelo_nombre": "Caja regular de 4 solapas",
+   "modelo_corto": "caja regular"
   },
   {
    "codigo": "CD-033",
@@ -1069,7 +1285,10 @@
    ],
    "medida": "43 × 33 × 23 cm",
    "ahorra_suaje": false,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "regular",
+   "modelo_nombre": "Caja regular de 4 solapas",
+   "modelo_corto": "caja regular"
   },
   {
    "codigo": "TC-001",
@@ -1083,7 +1302,10 @@
    ],
    "medida": "35.5 × 10.1 × 26 cm",
    "ahorra_suaje": true,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "oficio",
+   "modelo_nombre": "Caja para hojas tamaño oficio (tipo archivo)",
+   "modelo_corto": "caja tipo archivo"
   },
   {
    "codigo": "TC-002",
@@ -1097,7 +1319,10 @@
    ],
    "medida": "39 × 32 × 19 cm",
    "ahorra_suaje": true,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "automatico",
+   "modelo_nombre": "Caja de armado automático con tapa",
+   "modelo_corto": "caja de armado automático"
   },
   {
    "codigo": "TC-003",
@@ -1111,7 +1336,10 @@
    ],
    "medida": "40 × 26 × 18 cm",
    "ahorra_suaje": true,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "automatico",
+   "modelo_nombre": "Caja de armado automático con tapa",
+   "modelo_corto": "caja de armado automático"
   },
   {
    "codigo": "TC-006",
@@ -1125,7 +1353,10 @@
    ],
    "medida": "28.5 × 25.5 × 10.5 cm",
    "ahorra_suaje": true,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "automatico",
+   "modelo_nombre": "Caja de armado automático con tapa",
+   "modelo_corto": "caja de armado automático"
   },
   {
    "codigo": "TC-004",
@@ -1139,7 +1370,10 @@
    ],
    "medida": "47.3 × 35.2 × 8.5 cm",
    "ahorra_suaje": true,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "charola",
+   "modelo_nombre": "Charola sin tapa",
+   "modelo_corto": "charola"
   },
   {
    "codigo": "TC-005",
@@ -1153,11 +1387,14 @@
    ],
    "medida": "217.5 × 9 × 9 cm",
    "ahorra_suaje": true,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "larga",
+   "modelo_nombre": "Caja larga",
+   "modelo_corto": "caja larga"
   },
   {
    "codigo": "TM-001",
-   "nombre": "Caja troquelada microcorrugado",
+   "nombre": "Mailer (caja de envío con tapa)",
    "tipo": "Troquelada microcorrugado",
    "grupo": "tm",
    "medida_cm": [
@@ -1167,11 +1404,14 @@
    ],
    "medida": "34 × 22 × 7.5 cm",
    "ahorra_suaje": true,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "mailer",
+   "modelo_nombre": "Mailer (caja de envío con tapa)",
+   "modelo_corto": "mailer"
   },
   {
    "codigo": "TM-002",
-   "nombre": "Caja troquelada microcorrugado",
+   "nombre": "Mailer (caja de envío con tapa)",
    "tipo": "Troquelada microcorrugado",
    "grupo": "tm",
    "medida_cm": [
@@ -1181,11 +1421,14 @@
    ],
    "medida": "25.8 × 14.5 × 14.5 cm",
    "ahorra_suaje": true,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "mailer",
+   "modelo_nombre": "Mailer (caja de envío con tapa)",
+   "modelo_corto": "mailer"
   },
   {
    "codigo": "TM-003",
-   "nombre": "Caja troquelada microcorrugado",
+   "nombre": "Mailer (caja de envío con tapa)",
    "tipo": "Troquelada microcorrugado",
    "grupo": "tm",
    "medida_cm": [
@@ -1195,11 +1438,14 @@
    ],
    "medida": "13.5 × 12.8 × 7.5 cm",
    "ahorra_suaje": true,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "mailer",
+   "modelo_nombre": "Mailer (caja de envío con tapa)",
+   "modelo_corto": "mailer"
   },
   {
    "codigo": "TM-004",
-   "nombre": "Caja troquelada microcorrugado",
+   "nombre": "Mailer (caja de envío con tapa)",
    "tipo": "Troquelada microcorrugado",
    "grupo": "tm",
    "medida_cm": [
@@ -1209,11 +1455,14 @@
    ],
    "medida": "26 × 8 × 8 cm",
    "ahorra_suaje": true,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "mailer",
+   "modelo_nombre": "Mailer (caja de envío con tapa)",
+   "modelo_corto": "mailer"
   },
   {
    "codigo": "TM-005",
-   "nombre": "Caja troquelada microcorrugado",
+   "nombre": "Mailer (caja de envío con tapa)",
    "tipo": "Troquelada microcorrugado",
    "grupo": "tm",
    "medida_cm": [
@@ -1223,11 +1472,14 @@
    ],
    "medida": "13 × 8 × 10 cm",
    "ahorra_suaje": true,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "mailer",
+   "modelo_nombre": "Mailer (caja de envío con tapa)",
+   "modelo_corto": "mailer"
   },
   {
    "codigo": "TM-006",
-   "nombre": "Caja troquelada microcorrugado",
+   "nombre": "Mailer (caja de envío con tapa)",
    "tipo": "Troquelada microcorrugado",
    "grupo": "tm",
    "medida_cm": [
@@ -1237,11 +1489,14 @@
    ],
    "medida": "13 × 8 × 8.3 cm",
    "ahorra_suaje": true,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "mailer",
+   "modelo_nombre": "Mailer (caja de envío con tapa)",
+   "modelo_corto": "mailer"
   },
   {
    "codigo": "TM-007",
-   "nombre": "Caja troquelada microcorrugado",
+   "nombre": "Mailer (caja de envío con tapa)",
    "tipo": "Troquelada microcorrugado",
    "grupo": "tm",
    "medida_cm": [
@@ -1251,11 +1506,14 @@
    ],
    "medida": "13 × 8 × 8 cm",
    "ahorra_suaje": true,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "mailer",
+   "modelo_nombre": "Mailer (caja de envío con tapa)",
+   "modelo_corto": "mailer"
   },
   {
    "codigo": "TM-008",
-   "nombre": "Caja troquelada microcorrugado",
+   "nombre": "Charola sin tapa",
    "tipo": "Troquelada microcorrugado",
    "grupo": "tm",
    "medida_cm": [
@@ -1265,11 +1523,14 @@
    ],
    "medida": "47 × 33.5 × 8 cm",
    "ahorra_suaje": true,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "charola",
+   "modelo_nombre": "Charola sin tapa",
+   "modelo_corto": "charola"
   },
   {
    "codigo": "TM-009",
-   "nombre": "Caja troquelada microcorrugado",
+   "nombre": "Charola sin tapa",
    "tipo": "Troquelada microcorrugado",
    "grupo": "tm",
    "medida_cm": [
@@ -1279,11 +1540,14 @@
    ],
    "medida": "68 × 48 × 8 cm",
    "ahorra_suaje": true,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "charola",
+   "modelo_nombre": "Charola sin tapa",
+   "modelo_corto": "charola"
   },
   {
    "codigo": "TM-010",
-   "nombre": "Caja troquelada microcorrugado",
+   "nombre": "Caja con tapa abatible",
    "tipo": "Troquelada microcorrugado",
    "grupo": "tm",
    "medida_cm": [
@@ -1293,11 +1557,14 @@
    ],
    "medida": "6.5 × 6.5 × 5 cm",
    "ahorra_suaje": true,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "tapa_abatible",
+   "modelo_nombre": "Caja con tapa abatible",
+   "modelo_corto": "caja con tapa abatible"
   },
   {
    "codigo": "TM-011",
-   "nombre": "Caja troquelada microcorrugado",
+   "nombre": "Caja con tapa abatible",
    "tipo": "Troquelada microcorrugado",
    "grupo": "tm",
    "medida_cm": [
@@ -1307,11 +1574,14 @@
    ],
    "medida": "27.5 × 10 × 35 cm",
    "ahorra_suaje": true,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "tapa_abatible",
+   "modelo_nombre": "Caja con tapa abatible",
+   "modelo_corto": "caja con tapa abatible"
   },
   {
    "codigo": "TM-012",
-   "nombre": "Caja troquelada microcorrugado",
+   "nombre": "Mailer (caja de envío con tapa)",
    "tipo": "Troquelada microcorrugado",
    "grupo": "tm",
    "medida_cm": [
@@ -1321,11 +1591,14 @@
    ],
    "medida": "29 × 22.2 × 5.6 cm",
    "ahorra_suaje": true,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "mailer",
+   "modelo_nombre": "Mailer (caja de envío con tapa)",
+   "modelo_corto": "mailer"
   },
   {
    "codigo": "TM-013",
-   "nombre": "Caja troquelada microcorrugado",
+   "nombre": "Mailer (caja de envío con tapa)",
    "tipo": "Troquelada microcorrugado",
    "grupo": "tm",
    "medida_cm": [
@@ -1335,11 +1608,14 @@
    ],
    "medida": "35.3 × 12 × 19 cm",
    "ahorra_suaje": true,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "mailer",
+   "modelo_nombre": "Mailer (caja de envío con tapa)",
+   "modelo_corto": "mailer"
   },
   {
    "codigo": "TM-014",
-   "nombre": "Caja troquelada microcorrugado",
+   "nombre": "Caja con funda deslizable (tipo cajón)",
    "tipo": "Troquelada microcorrugado",
    "grupo": "tm",
    "medida_cm": [
@@ -1349,11 +1625,14 @@
    ],
    "medida": "18 × 11.2 × 5 cm",
    "ahorra_suaje": true,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "funda",
+   "modelo_nombre": "Caja con funda deslizable (tipo cajón)",
+   "modelo_corto": "caja con funda deslizable"
   },
   {
    "codigo": "TM-015",
-   "nombre": "Caja con funda deslizable",
+   "nombre": "Caja con funda deslizable (tipo cajón)",
    "tipo": "Troquelada microcorrugado",
    "grupo": "tm",
    "medida_cm": [
@@ -1363,11 +1642,14 @@
    ],
    "medida": "39.5 × 25.5 × 7.5 cm",
    "ahorra_suaje": true,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "funda",
+   "modelo_nombre": "Caja con funda deslizable (tipo cajón)",
+   "modelo_corto": "caja con funda deslizable"
   },
   {
    "codigo": "TM-016",
-   "nombre": "Caja con funda deslizable",
+   "nombre": "Caja con funda deslizable (tipo cajón)",
    "tipo": "Troquelada microcorrugado",
    "grupo": "tm",
    "medida_cm": [
@@ -1377,7 +1659,10 @@
    ],
    "medida": "19.3 × 19 × 8.1 cm",
    "ahorra_suaje": true,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "funda",
+   "modelo_nombre": "Caja con funda deslizable (tipo cajón)",
+   "modelo_corto": "caja con funda deslizable"
   },
   {
    "codigo": "TM-017",
@@ -1391,7 +1676,10 @@
    ],
    "medida": "29.8 × 13.8 × 6 cm",
    "ahorra_suaje": true,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "huevo",
+   "modelo_nombre": "Caja para huevo",
+   "modelo_corto": "caja para huevo"
   },
   {
    "codigo": "TM-018",
@@ -1405,11 +1693,14 @@
    ],
    "medida": "29.8 × 10 × 6.5 cm",
    "ahorra_suaje": true,
-   "minimo": 300
+   "minimo": 300,
+   "modelo": "huevo",
+   "modelo_nombre": "Caja para huevo",
+   "modelo_corto": "caja para huevo"
   },
   {
    "codigo": "PL-001",
-   "nombre": "Caja plegadiza",
+   "nombre": "Cajita cuadrada con tapa",
    "tipo": "Plegadiza caple/sulfatado",
    "grupo": "pl",
    "medida_cm": [
@@ -1419,11 +1710,14 @@
    ],
    "medida": "4.5 × 4 × 4 cm",
    "ahorra_suaje": true,
-   "minimo": 1000
+   "minimo": 1000,
+   "modelo": "cubo",
+   "modelo_nombre": "Cajita cuadrada con tapa",
+   "modelo_corto": "cajita cuadrada"
   },
   {
    "codigo": "PL-002",
-   "nombre": "Caja plegadiza",
+   "nombre": "Cajita cuadrada con tapa",
    "tipo": "Plegadiza caple/sulfatado",
    "grupo": "pl",
    "medida_cm": [
@@ -1433,11 +1727,14 @@
    ],
    "medida": "5.9 × 5 × 2 cm",
    "ahorra_suaje": true,
-   "minimo": 1000
+   "minimo": 1000,
+   "modelo": "cubo",
+   "modelo_nombre": "Cajita cuadrada con tapa",
+   "modelo_corto": "cajita cuadrada"
   },
   {
    "codigo": "PL-003",
-   "nombre": "Caja plegadiza",
+   "nombre": "Cajita cuadrada con tapa",
    "tipo": "Plegadiza caple/sulfatado",
    "grupo": "pl",
    "medida_cm": [
@@ -1447,11 +1744,14 @@
    ],
    "medida": "5.6 × 4.5 × 4 cm",
    "ahorra_suaje": true,
-   "minimo": 1000
+   "minimo": 1000,
+   "modelo": "cubo",
+   "modelo_nombre": "Cajita cuadrada con tapa",
+   "modelo_corto": "cajita cuadrada"
   },
   {
    "codigo": "PL-004",
-   "nombre": "Caja plegadiza",
+   "nombre": "Cajita cuadrada con tapa",
    "tipo": "Plegadiza caple/sulfatado",
    "grupo": "pl",
    "medida_cm": [
@@ -1461,11 +1761,14 @@
    ],
    "medida": "6.8 × 6.5 × 5 cm",
    "ahorra_suaje": true,
-   "minimo": 1000
+   "minimo": 1000,
+   "modelo": "cubo",
+   "modelo_nombre": "Cajita cuadrada con tapa",
+   "modelo_corto": "cajita cuadrada"
   },
   {
    "codigo": "PL-005",
-   "nombre": "Caja plegadiza",
+   "nombre": "Cajita cuadrada con tapa",
    "tipo": "Plegadiza caple/sulfatado",
    "grupo": "pl",
    "medida_cm": [
@@ -1475,11 +1778,14 @@
    ],
    "medida": "8.5 × 7 × 7.5 cm",
    "ahorra_suaje": true,
-   "minimo": 1000
+   "minimo": 1000,
+   "modelo": "cubo",
+   "modelo_nombre": "Cajita cuadrada con tapa",
+   "modelo_corto": "cajita cuadrada"
   },
   {
    "codigo": "PL-006",
-   "nombre": "Caja plegadiza",
+   "nombre": "Cajita cuadrada con tapa",
    "tipo": "Plegadiza caple/sulfatado",
    "grupo": "pl",
    "medida_cm": [
@@ -1489,11 +1795,14 @@
    ],
    "medida": "7.4 × 4.5 × 3.9 cm",
    "ahorra_suaje": true,
-   "minimo": 1000
+   "minimo": 1000,
+   "modelo": "cubo",
+   "modelo_nombre": "Cajita cuadrada con tapa",
+   "modelo_corto": "cajita cuadrada"
   },
   {
    "codigo": "PL-007",
-   "nombre": "Caja plegadiza",
+   "nombre": "Cajita cuadrada con tapa",
    "tipo": "Plegadiza caple/sulfatado",
    "grupo": "pl",
    "medida_cm": [
@@ -1503,11 +1812,14 @@
    ],
    "medida": "7 × 6.7 × 4 cm",
    "ahorra_suaje": true,
-   "minimo": 1000
+   "minimo": 1000,
+   "modelo": "cubo",
+   "modelo_nombre": "Cajita cuadrada con tapa",
+   "modelo_corto": "cajita cuadrada"
   },
   {
    "codigo": "PL-008",
-   "nombre": "Caja plegadiza",
+   "nombre": "Caja dispensadora (tipo cubrebocas)",
    "tipo": "Plegadiza caple/sulfatado",
    "grupo": "pl",
    "medida_cm": [
@@ -1517,11 +1829,14 @@
    ],
    "medida": "20 × 10.5 × 9 cm",
    "ahorra_suaje": true,
-   "minimo": 1000
+   "minimo": 1000,
+   "modelo": "dispensador",
+   "modelo_nombre": "Caja dispensadora (tipo cubrebocas)",
+   "modelo_corto": "caja dispensadora"
   },
   {
    "codigo": "PL-009",
-   "nombre": "Caja plegadiza",
+   "nombre": "Caja dispensadora (tipo cubrebocas)",
    "tipo": "Plegadiza caple/sulfatado",
    "grupo": "pl",
    "medida_cm": [
@@ -1531,11 +1846,14 @@
    ],
    "medida": "19 × 10 × 10 cm",
    "ahorra_suaje": true,
-   "minimo": 1000
+   "minimo": 1000,
+   "modelo": "dispensador",
+   "modelo_nombre": "Caja dispensadora (tipo cubrebocas)",
+   "modelo_corto": "caja dispensadora"
   },
   {
    "codigo": "PL-010",
-   "nombre": "Caja plegadiza",
+   "nombre": "Caja con tapa abatible",
    "tipo": "Plegadiza caple/sulfatado",
    "grupo": "pl",
    "medida_cm": [
@@ -1545,11 +1863,14 @@
    ],
    "medida": "9.5 × 6 × 2.3 cm",
    "ahorra_suaje": true,
-   "minimo": 1000
+   "minimo": 1000,
+   "modelo": "tapa_abatible",
+   "modelo_nombre": "Caja con tapa abatible",
+   "modelo_corto": "caja con tapa abatible"
   },
   {
    "codigo": "PL-011",
-   "nombre": "Caja plegadiza",
+   "nombre": "Caja almohada",
    "tipo": "Plegadiza caple/sulfatado",
    "grupo": "pl",
    "medida_cm": [
@@ -1559,11 +1880,14 @@
    ],
    "medida": "9 × 5 × 2 cm",
    "ahorra_suaje": true,
-   "minimo": 1000
+   "minimo": 1000,
+   "modelo": "almohada",
+   "modelo_nombre": "Caja almohada",
+   "modelo_corto": "caja almohada"
   },
   {
    "codigo": "PL-012",
-   "nombre": "Caja plegadiza",
+   "nombre": "Exhibidor de mostrador",
    "tipo": "Plegadiza caple/sulfatado",
    "grupo": "pl",
    "medida_cm": [
@@ -1573,11 +1897,14 @@
    ],
    "medida": "16 × 8.5 × 8.5 cm",
    "ahorra_suaje": true,
-   "minimo": 1000
+   "minimo": 1000,
+   "modelo": "exhibidor",
+   "modelo_nombre": "Exhibidor de mostrador",
+   "modelo_corto": "exhibidor"
   },
   {
    "codigo": "PL-030",
-   "nombre": "Caja plegadiza",
+   "nombre": "Exhibidor de mostrador",
    "tipo": "Plegadiza caple/sulfatado",
    "grupo": "pl",
    "medida_cm": [
@@ -1587,11 +1914,14 @@
    ],
    "medida": "20 × 11.5 × 14 cm",
    "ahorra_suaje": true,
-   "minimo": 1000
+   "minimo": 1000,
+   "modelo": "exhibidor",
+   "modelo_nombre": "Exhibidor de mostrador",
+   "modelo_corto": "exhibidor"
   },
   {
    "codigo": "PL-013",
-   "nombre": "Caja plegadiza",
+   "nombre": "Estuche alargado (frascos y cosméticos)",
    "tipo": "Plegadiza caple/sulfatado",
    "grupo": "pl",
    "medida_cm": [
@@ -1601,11 +1931,14 @@
    ],
    "medida": "5.5 × 5.5 × 11.5 cm",
    "ahorra_suaje": true,
-   "minimo": 1000
+   "minimo": 1000,
+   "modelo": "estuche",
+   "modelo_nombre": "Estuche alargado (frascos y cosméticos)",
+   "modelo_corto": "estuche"
   },
   {
    "codigo": "PL-014",
-   "nombre": "Caja plegadiza",
+   "nombre": "Estuche alargado (frascos y cosméticos)",
    "tipo": "Plegadiza caple/sulfatado",
    "grupo": "pl",
    "medida_cm": [
@@ -1615,11 +1948,14 @@
    ],
    "medida": "8 × 8 × 5.3 cm",
    "ahorra_suaje": true,
-   "minimo": 1000
+   "minimo": 1000,
+   "modelo": "estuche",
+   "modelo_nombre": "Estuche alargado (frascos y cosméticos)",
+   "modelo_corto": "estuche"
   },
   {
    "codigo": "PL-015",
-   "nombre": "Caja plegadiza",
+   "nombre": "Estuche alargado (frascos y cosméticos)",
    "tipo": "Plegadiza caple/sulfatado",
    "grupo": "pl",
    "medida_cm": [
@@ -1629,11 +1965,14 @@
    ],
    "medida": "3.5 × 3.5 × 11 cm",
    "ahorra_suaje": true,
-   "minimo": 1000
+   "minimo": 1000,
+   "modelo": "estuche",
+   "modelo_nombre": "Estuche alargado (frascos y cosméticos)",
+   "modelo_corto": "estuche"
   },
   {
    "codigo": "PL-016",
-   "nombre": "Caja plegadiza",
+   "nombre": "Estuche alargado (frascos y cosméticos)",
    "tipo": "Plegadiza caple/sulfatado",
    "grupo": "pl",
    "medida_cm": [
@@ -1643,11 +1982,14 @@
    ],
    "medida": "1.8 × 1.8 × 11 cm",
    "ahorra_suaje": true,
-   "minimo": 1000
+   "minimo": 1000,
+   "modelo": "estuche",
+   "modelo_nombre": "Estuche alargado (frascos y cosméticos)",
+   "modelo_corto": "estuche"
   },
   {
    "codigo": "PL-017",
-   "nombre": "Caja plegadiza",
+   "nombre": "Estuche alargado (frascos y cosméticos)",
    "tipo": "Plegadiza caple/sulfatado",
    "grupo": "pl",
    "medida_cm": [
@@ -1657,11 +1999,14 @@
    ],
    "medida": "4 × 4 × 15 cm",
    "ahorra_suaje": true,
-   "minimo": 1000
+   "minimo": 1000,
+   "modelo": "estuche",
+   "modelo_nombre": "Estuche alargado (frascos y cosméticos)",
+   "modelo_corto": "estuche"
   },
   {
    "codigo": "PL-028",
-   "nombre": "Caja plegadiza",
+   "nombre": "Estuche alargado (frascos y cosméticos)",
    "tipo": "Plegadiza caple/sulfatado",
    "grupo": "pl",
    "medida_cm": [
@@ -1671,11 +2016,14 @@
    ],
    "medida": "2.8 × 2.8 × 7 cm",
    "ahorra_suaje": true,
-   "minimo": 1000
+   "minimo": 1000,
+   "modelo": "estuche",
+   "modelo_nombre": "Estuche alargado (frascos y cosméticos)",
+   "modelo_corto": "estuche"
   },
   {
    "codigo": "PL-018",
-   "nombre": "Caja plegadiza",
+   "nombre": "Charola sin tapa",
    "tipo": "Plegadiza caple/sulfatado",
    "grupo": "pl",
    "medida_cm": [
@@ -1685,11 +2033,14 @@
    ],
    "medida": "13.5 × 9.5 × 3 cm",
    "ahorra_suaje": true,
-   "minimo": 1000
+   "minimo": 1000,
+   "modelo": "charola",
+   "modelo_nombre": "Charola sin tapa",
+   "modelo_corto": "charola"
   },
   {
    "codigo": "PL-019",
-   "nombre": "Caja plegadiza",
+   "nombre": "Caja con tapa abatible",
    "tipo": "Plegadiza caple/sulfatado",
    "grupo": "pl",
    "medida_cm": [
@@ -1699,11 +2050,14 @@
    ],
    "medida": "19.5 × 13 × 5 cm",
    "ahorra_suaje": true,
-   "minimo": 1000
+   "minimo": 1000,
+   "modelo": "tapa_abatible",
+   "modelo_nombre": "Caja con tapa abatible",
+   "modelo_corto": "caja con tapa abatible"
   },
   {
    "codigo": "PL-020",
-   "nombre": "Caja plegadiza",
+   "nombre": "Estuche alargado (frascos y cosméticos)",
    "tipo": "Plegadiza caple/sulfatado",
    "grupo": "pl",
    "medida_cm": [
@@ -1713,11 +2067,14 @@
    ],
    "medida": "3.8 × 3.8 × 11.6 cm",
    "ahorra_suaje": true,
-   "minimo": 1000
+   "minimo": 1000,
+   "modelo": "estuche",
+   "modelo_nombre": "Estuche alargado (frascos y cosméticos)",
+   "modelo_corto": "estuche"
   },
   {
    "codigo": "PL-021",
-   "nombre": "Caja plegadiza",
+   "nombre": "Estuche alargado (frascos y cosméticos)",
    "tipo": "Plegadiza caple/sulfatado",
    "grupo": "pl",
    "medida_cm": [
@@ -1727,11 +2084,14 @@
    ],
    "medida": "5.9 × 5.9 × 4.8 cm",
    "ahorra_suaje": true,
-   "minimo": 1000
+   "minimo": 1000,
+   "modelo": "estuche",
+   "modelo_nombre": "Estuche alargado (frascos y cosméticos)",
+   "modelo_corto": "estuche"
   },
   {
    "codigo": "PL-022",
-   "nombre": "Caja plegadiza",
+   "nombre": "Estuche alargado (frascos y cosméticos)",
    "tipo": "Plegadiza caple/sulfatado",
    "grupo": "pl",
    "medida_cm": [
@@ -1741,11 +2101,14 @@
    ],
    "medida": "5 × 5 × 14 cm",
    "ahorra_suaje": true,
-   "minimo": 1000
+   "minimo": 1000,
+   "modelo": "estuche",
+   "modelo_nombre": "Estuche alargado (frascos y cosméticos)",
+   "modelo_corto": "estuche"
   },
   {
    "codigo": "PL-023",
-   "nombre": "Caja plegadiza",
+   "nombre": "Estuche alargado (frascos y cosméticos)",
    "tipo": "Plegadiza caple/sulfatado",
    "grupo": "pl",
    "medida_cm": [
@@ -1755,11 +2118,14 @@
    ],
    "medida": "2.3 × 2.3 × 8.8 cm",
    "ahorra_suaje": true,
-   "minimo": 1000
+   "minimo": 1000,
+   "modelo": "estuche",
+   "modelo_nombre": "Estuche alargado (frascos y cosméticos)",
+   "modelo_corto": "estuche"
   },
   {
    "codigo": "PL-024",
-   "nombre": "Caja plegadiza",
+   "nombre": "Estuche alargado (frascos y cosméticos)",
    "tipo": "Plegadiza caple/sulfatado",
    "grupo": "pl",
    "medida_cm": [
@@ -1769,11 +2135,14 @@
    ],
    "medida": "5.1 × 5.1 × 20.1 cm",
    "ahorra_suaje": true,
-   "minimo": 1000
+   "minimo": 1000,
+   "modelo": "estuche",
+   "modelo_nombre": "Estuche alargado (frascos y cosméticos)",
+   "modelo_corto": "estuche"
   },
   {
    "codigo": "PL-025",
-   "nombre": "Caja plegadiza",
+   "nombre": "Estuche alargado (frascos y cosméticos)",
    "tipo": "Plegadiza caple/sulfatado",
    "grupo": "pl",
    "medida_cm": [
@@ -1783,11 +2152,14 @@
    ],
    "medida": "5.2 × 5.1 × 20.1 cm",
    "ahorra_suaje": true,
-   "minimo": 1000
+   "minimo": 1000,
+   "modelo": "estuche",
+   "modelo_nombre": "Estuche alargado (frascos y cosméticos)",
+   "modelo_corto": "estuche"
   },
   {
    "codigo": "PL-026",
-   "nombre": "Caja plegadiza",
+   "nombre": "Estuche alargado (frascos y cosméticos)",
    "tipo": "Plegadiza caple/sulfatado",
    "grupo": "pl",
    "medida_cm": [
@@ -1797,11 +2169,14 @@
    ],
    "medida": "5.8 × 2.8 × 7.8 cm",
    "ahorra_suaje": true,
-   "minimo": 1000
+   "minimo": 1000,
+   "modelo": "estuche",
+   "modelo_nombre": "Estuche alargado (frascos y cosméticos)",
+   "modelo_corto": "estuche"
   },
   {
    "codigo": "PL-027",
-   "nombre": "Caja plegadiza",
+   "nombre": "Estuche alargado (frascos y cosméticos)",
    "tipo": "Plegadiza caple/sulfatado",
    "grupo": "pl",
    "medida_cm": [
@@ -1811,11 +2186,14 @@
    ],
    "medida": "5.6 × 4.5 × 16.9 cm",
    "ahorra_suaje": true,
-   "minimo": 1000
+   "minimo": 1000,
+   "modelo": "estuche",
+   "modelo_nombre": "Estuche alargado (frascos y cosméticos)",
+   "modelo_corto": "estuche"
   },
   {
    "codigo": "PL-029",
-   "nombre": "Caja plegadiza",
+   "nombre": "Estuche alargado (frascos y cosméticos)",
    "tipo": "Plegadiza caple/sulfatado",
    "grupo": "pl",
    "medida_cm": [
@@ -1825,7 +2203,10 @@
    ],
    "medida": "9.7 × 4.9 × 20.1 cm",
    "ahorra_suaje": true,
-   "minimo": 1000
+   "minimo": 1000,
+   "modelo": "estuche",
+   "modelo_nombre": "Estuche alargado (frascos y cosméticos)",
+   "modelo_corto": "estuche"
   }
  ]
 }
